@@ -8,10 +8,10 @@ const Hero: React.FC = () => {
     <section className="text-center pt-24 pb-16 md:pt-32 md:pb-24">
       <div className="container mx-auto px-6">
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6">
-          Turn feedback chaos into
+          Customer Feedback is Everywhere
           <br />
           <span className="bg-gradient-to-r from-purple-500 to-pink-500 bg-clip-text text-transparent">
-            actionable customer intelligence
+            Customer Intelligence is here.
           </span>
         </h1>
         <p className="max-w-3xl mx-auto text-lg md:text-xl text-gray-400 mb-10">

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { EnterpretLogo, PlayIcon, CheckCircleIcon, PlusCircleIcon, MinusCircleIcon } from '../components/icons/Icons';
+import { PlayIcon, CheckCircleIcon, PlusCircleIcon, MinusCircleIcon } from '../components/icons/Icons';
 import Logos from '../components/Logos';
 import Footer from '../components/Footer';
 
@@ -60,9 +60,8 @@ const BookADemoPage: React.FC = () => {
             </div>
             
             <header className="container mx-auto px-6 py-8">
-                <Link to="/" className="flex items-center gap-2 text-2xl font-bold">
-                    <EnterpretLogo />
-                    <span className="font-semibold">Enterpret</span>
+                <Link to="/" className="flex items-center">
+                    <img src="/images/logos/logo.webp" alt="Enterpret" className="h-8 w-auto" />
                 </Link>
             </header>
             
@@ -72,7 +71,7 @@ const BookADemoPage: React.FC = () => {
                     <div className="space-y-10">
                         <h1 className="text-4xl lg:text-5xl font-bold tracking-tight">See Enterpret in action</h1>
                         <div className="relative">
-                            <img src="https://assets-global.website-files.com/64552562479e43697a85a4f1/660c5a3b37a5146c85521b4a_Group%201000007128.webp" alt="Enterpret Product Tour" className="rounded-lg border border-gray-800" />
+                            <img src="/images/sections/section5.webp" alt="Enterpret Product Tour" className="rounded-lg border border-gray-800" />
                             <div className="absolute inset-0 flex items-center justify-center">
                                 <button className="flex items-center gap-2 px-6 py-3 border border-gray-600 rounded-full bg-black/50 backdrop-blur-sm hover:bg-white hover:text-black transition-colors">
                                     Product Tour <PlayIcon />

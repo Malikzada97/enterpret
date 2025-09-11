@@ -133,3 +133,89 @@ export const MinusCircleIcon: React.FC = () => (
         <path strokeLinecap="round" strokeLinejoin="round" d="M15 12H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" />
     </svg>
 );
+
+// New Product Dropdown Icons
+export const UnifiedFeedbackIcon: React.FC = () => (
+    <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none">
+        <defs>
+            <linearGradient id="unifiedFeedback" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style={{stopColor: '#a855f7', stopOpacity:1}} />
+                <stop offset="100%" style={{stopColor: '#ec4899', stopOpacity:1}} />
+            </linearGradient>
+        </defs>
+        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="url(#unifiedFeedback)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
+    </svg>
+);
+
+export const KnowledgeGraphIcon: React.FC = () => (
+    <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none">
+        <defs>
+            <linearGradient id="knowledgeGraph" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style={{stopColor: '#a855f7', stopOpacity:1}} />
+                <stop offset="100%" style={{stopColor: '#ec4899', stopOpacity:1}} />
+            </linearGradient>
+        </defs>
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="url(#knowledgeGraph)"/>
+    </svg>
+);
+
+export const InsightsIcon: React.FC = () => (
+    <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none">
+        <defs>
+            <linearGradient id="insights" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style={{stopColor: '#a855f7', stopOpacity:1}} />
+                <stop offset="100%" style={{stopColor: '#ec4899', stopOpacity:1}} />
+            </linearGradient>
+        </defs>
+        <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" stroke="url(#insights)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
+    </svg>
+);
+
+export const SyncedUsersIcon: React.FC = () => (
+    <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none">
+        <defs>
+            <linearGradient id="syncedUsers" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style={{stopColor: '#a855f7', stopOpacity:1}} />
+                <stop offset="100%" style={{stopColor: '#ec4899', stopOpacity:1}} />
+            </linearGradient>
+        </defs>
+        <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 7a4 4 0 100 8 4 4 0 000-8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="url(#syncedUsers)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
+    </svg>
+);
+
+export const WisdomIcon: React.FC = () => (
+    <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none">
+        <defs>
+            <linearGradient id="wisdom" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style={{stopColor: '#a855f7', stopOpacity:1}} />
+                <stop offset="100%" style={{stopColor: '#ec4899', stopOpacity:1}} />
+            </linearGradient>
+        </defs>
+        <circle cx="12" cy="12" r="10" stroke="url(#wisdom)" strokeWidth="2" fill="none"/>
+        <path d="M12 6v6l4 2" stroke="url(#wisdom)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
+    </svg>
+);
+
+export const CloseLoopIcon: React.FC = () => (
+    <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none">
+        <defs>
+            <linearGradient id="closeLoop" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style={{stopColor: '#a855f7', stopOpacity:1}} />
+                <stop offset="100%" style={{stopColor: '#ec4899', stopOpacity:1}} />
+            </linearGradient>
+        </defs>
+        <path d="M21 12a9 9 0 11-6.219-8.56" stroke="url(#closeLoop)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
+    </svg>
+);
+
+export const QualityMonitorIcon: React.FC = () => (
+    <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none">
+        <defs>
+            <linearGradient id="qualityMonitor" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style={{stopColor: '#a855f7', stopOpacity:1}} />
+                <stop offset="100%" style={{stopColor: '#ec4899', stopOpacity:1}} />
+            </linearGradient>
+        </defs>
+        <path d="M9 12l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="url(#qualityMonitor)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
+    </svg>
+);

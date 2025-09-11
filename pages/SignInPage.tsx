@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { EnterpretLogo, GoogleLogo, MailIcon, LockIcon } from '../components/icons/Icons';
+import { GoogleLogo, MailIcon, LockIcon } from '../components/icons/Icons';
 
 const SignInPage: React.FC = () => {
   return (
@@ -8,9 +8,8 @@ const SignInPage: React.FC = () => {
       <div className="w-full max-w-[380px] bg-[#1c1b2f] border border-[#333147] rounded-lg p-8 text-gray-200">
         <div className="text-center mb-8">
           <p className="text-gray-400 mb-2">Welcome to</p>
-          <Link to="/" className="flex items-center justify-center gap-2 text-2xl font-bold">
-            <EnterpretLogo />
-            <span className="font-semibold text-white">Enterpret</span>
+          <Link to="/" className="flex items-center justify-center">
+            <img src="/images/logos/logo.webp" alt="Enterpret" className="h-8 w-auto" />
           </Link>
         </div>
 

@@ -7,7 +7,7 @@ const CopilotSection: React.FC = () => {
             <div className="container mx-auto px-6">
                 <div className="flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-24">
                     <div className="lg:w-1/2">
-                        <img src="https://assets-global.website-files.com/64552562479e43697a85a4f1/660c63e27606132034914c67_Group%201000007131.webp" alt="Copilot chat interface" className="rounded-lg shadow-2xl shadow-purple-900/30" />
+                        <img src="/images/sections/section4.webp" alt="Copilot chat interface" className="rounded-lg shadow-2xl shadow-purple-900/30" />
                     </div>
                     <div className="lg:w-1/2 text-center lg:text-left">
                         <span className="text-sm font-bold text-purple-400 tracking-widest">COPILOT</span>
@@ -17,7 +17,7 @@ const CopilotSection: React.FC = () => {
                                 "Wisdom saves me hours every week. I can condense feedback with a single click, replacing the tedious process of reading through hundreds of tickets. It’s life-changing!"
                             </blockquote>
                             <div className="flex items-center gap-4">
-                                <img src="https://assets-global.website-files.com/64552562479e43697a85a4f1/654923e3ff5c138096f30a90_jill-mckinney-director-of-customer-support-at-descript.webp" alt="Jill McKinney" className="w-12 h-12 rounded-full" />
+                                <img src="/images/people/jillmck.webp" alt="Jill McKinney" className="w-12 h-12 rounded-full" />
                                 <div>
                                     <p className="font-semibold">Jill McKinney</p>
                                     <p className="text-sm text-gray-400">Director of Customer Support</p>

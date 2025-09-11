@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { 
-  EnterpretLogo, 
   ChevronDown, 
   PlatformIcon,
   AggregateIcon,
@@ -16,7 +15,14 @@ import {
   VoCTeamIcon,
   BlogIcon,
   TemplatesIcon,
-  RightArrowIcon
+  RightArrowIcon,
+  UnifiedFeedbackIcon,
+  KnowledgeGraphIcon,
+  InsightsIcon,
+  SyncedUsersIcon,
+  WisdomIcon,
+  CloseLoopIcon,
+  QualityMonitorIcon
 } from './icons/Icons';
 
 const navLinks = [
@@ -26,20 +32,15 @@ const navLinks = [
     dropdown: {
       sections: [
         {
-          heading: 'PRODUCT FEATURES',
           items: [
-            { title: 'Platform Overview', description: 'One unified view of your customers', href: '#', icon: <PlatformIcon /> },
-            { title: 'Aggregate', description: 'Every voice, heard', href: '#', icon: <AggregateIcon /> },
-            { title: 'Analyze', description: 'Know, don’t guess', href: '#', icon: <AnalyzeIcon /> },
-            { title: 'Copilot', description: 'Chat your way to instant insights', href: '#', icon: <CopilotIcon /> },
-            { title: 'Act', description: 'Drive action with confidence', href: '#', icon: <ActIcon /> },
-          ],
-        },
-        {
-          heading: 'MORE',
-          items: [
-            { title: 'Integrations', description: 'Connect to all your feedback channels', href: '#', icon: <IntegrationsIcon /> },
-            { title: 'Changelog', description: 'See what’s new in Enterpret', href: '#', icon: <ChangelogIcon /> },
+            { title: 'Unified Feedback Repository', description: 'Eliminate data silos to get a unified source of truth', href: '#', icon: <UnifiedFeedbackIcon /> },
+            { title: 'Customer Knowledge Graph', description: 'Custom Taxonomy for deeper insights', href: '#', icon: <KnowledgeGraphIcon /> },
+            { title: 'Insights', description: 'Get credible and and actionable insights quickly', href: '#', icon: <InsightsIcon /> },
+            { title: 'Synced Users and Accounts', description: 'Connect feedback to revenue', href: '#', icon: <SyncedUsersIcon /> },
+            { title: 'Integrations', description: 'Connect to any app containing customer feedback', href: '#', icon: <IntegrationsIcon /> },
+            { title: 'Wisdom', description: 'The copilot for instant customer insights', href: '#', icon: <WisdomIcon /> },
+            { title: 'Close the Loop', description: 'Take action to drive product outcomes', href: '#', icon: <CloseLoopIcon /> },
+            { title: 'Quality Monitor Agent', description: 'Catch issues early—avoid crises entirely', href: '#', icon: <QualityMonitorIcon /> },
           ],
         }
       ]
@@ -97,28 +98,22 @@ const navLinks = [
 ];
 
 const DropdownContent: React.FC<{ dropdown: any }> = ({ dropdown }) => (
-  <div className={`grid ${dropdown.sections.length > 1 ? 'grid-cols-2 gap-x-12' : 'grid-cols-1'} `}>
+  <div className="grid grid-cols-2 gap-x-6 gap-y-3">
     {dropdown.sections.map((section: any, index: number) => (
-      <div key={index} className="flex flex-col">
-        {section.heading && <h3 className="text-xs font-semibold tracking-widest text-gray-500 uppercase mb-4">{section.heading}</h3>}
-        <ul className="flex flex-col gap-1">
-          {section.items.map((item: any) => (
-            <li key={item.title} className={item.isFooterLink ? 'mt-2 pt-2 border-t border-gray-800' : ''}>
-              <a href={item.href} className={`flex ${item.description ? 'items-start' : 'items-center'} gap-4 p-3 rounded-lg hover:bg-white/5 transition-colors`}>
-                {item.icon && (
-                  <div className="text-purple-400 mt-1 w-5 h-5 flex-shrink-0">{item.icon}</div>
-                )}
-                <div className="flex-grow">
-                  <p className="font-semibold text-white">{item.title}</p>
-                  {item.description && (
-                    <p className="text-sm text-gray-400">{item.description}</p>
-                  )}
-                </div>
-                {item.hasArrow && <div className="text-gray-400"><RightArrowIcon /></div>}
-              </a>
-            </li>
-          ))}
-        </ul>
+      <div key={index} className="contents">
+        {section.items.map((item: any) => (
+          <a key={item.title} href={item.href} className="flex items-start gap-3 p-3 rounded-lg hover:bg-white/5 transition-colors group">
+            {item.icon && (
+              <div className="mt-1 w-6 h-6 flex-shrink-0">{item.icon}</div>
+            )}
+            <div className="flex-grow">
+              <p className="font-semibold text-white text-sm group-hover:text-white transition-colors">{item.title}</p>
+              {item.description && (
+                <p className="text-xs text-gray-400 mt-1 leading-relaxed">{item.description}</p>
+              )}
+            </div>
+          </a>
+        ))}
       </div>
     ))}
   </div>
@@ -138,16 +133,15 @@ const Header: React.FC = () => {
 
   return (
     <>
-      <div className="text-center p-2 bg-gradient-to-r from-purple-600 to-pink-500 text-sm font-medium">
+      <div className="sticky top-0 z-50 text-center p-2 bg-gradient-to-r from-purple-600 to-pink-500 text-sm font-medium">
         New: Our first AI agent that detects, analyzes and alerts you on emerging issues - 24/7. <a href="#" className="underline">Learn more! →</a>
       </div>
-      <header className={`sticky top-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-[#04040F]/80 backdrop-blur-lg border-b border-gray-800' : 'bg-transparent'}`}>
+      <header className={`sticky top-12 z-40 w-full transition-all duration-300 ${isScrolled ? 'bg-[#04040F]/90 backdrop-blur-md border-b border-gray-800' : 'bg-transparent'}`}>
         <div className="container mx-auto px-6 py-6 flex justify-between items-center">
           
           <div className="flex-1 flex justify-start">
-            <Link to="/" className="flex items-center gap-2 text-2xl font-bold">
-              <EnterpretLogo />
-              <span className="font-semibold">Enterpret</span>
+            <Link to="/" className="flex items-center">
+              <img src="/images/logos/logo.webp" alt="Enterpret" className="h-8 w-auto" />
             </Link>
           </div>
           
@@ -165,10 +159,14 @@ const Header: React.FC = () => {
                   </Link>
                   {activeDropdown === link.name && link.dropdown && (
                     <div 
-                      className="absolute top-full left-1/2 -translate-x-1/2 mt-3 w-max max-w-2xl origin-top transition-all duration-200 ease-out"
+                      className="absolute top-full left-0 mt-2 w-max max-w-4xl origin-top transition-all duration-200 ease-out"
                       style={{ opacity: 1, transform: 'scale(1)' }}
                     >
-                      <div className="bg-[#0B0A12]/90 backdrop-blur-lg border border-gray-800 rounded-xl shadow-2xl p-6">
+                      {/* Up Arrow - positioned under the menu item */}
+                      <div className="flex justify-start ml-6 mb-0">
+                        <div className="w-0 h-0 border-l-[8px] border-r-[8px] border-b-[8px] border-l-transparent border-r-transparent border-b-[#1a1a2e]"></div>
+                      </div>
+                      <div className="bg-[#1a1a2e] border border-gray-700 rounded-lg shadow-2xl p-6">
                         <DropdownContent dropdown={link.dropdown} />
                       </div>
                     </div>

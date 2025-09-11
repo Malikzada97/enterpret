@@ -1,31 +1,5 @@
 import React from 'react';
 import { PlayIcon } from './icons/Icons';
-import {
-  XLogo,
-  IntercomLogo,
-  DelightedLogo,
-  PlayStoreLogo,
-  ZendeskLogo,
-  GainsightLogo,
-  AppStoreLogo,
-  SlackLogo,
-  SalesforceLogo,
-  G2Logo,
-  AmplitudeLogo,
-  SurveyMonkeyLogo,
-  EnterpretGradientEIcon,
-  InMomentLogo,
-  ChatBubbleLogo,
-} from './icons/Logos';
-
-
-const IconWrapper: React.FC<{ children: React.ReactNode, className?: string }> = ({ children, className }) => (
-    <div className={`absolute flex items-center justify-center bg-gray-900/50 backdrop-blur-sm border border-white/10 rounded-2xl shadow-lg ${className}`}>
-        <div className="h-1/2 w-1/2 text-gray-300">
-            {children}
-        </div>
-    </div>
-);
 
 const Integrations: React.FC = () => {
   return (
@@ -51,29 +25,12 @@ const Integrations: React.FC = () => {
             </div>
           </div>
           {/* Right Column */}
-          <div className="relative h-[26rem] w-full max-w-lg mx-auto">
-             <IconWrapper className="w-24 h-24 top-[5%] left-[5%]"><XLogo /></IconWrapper>
-             <IconWrapper className="w-24 h-24 top-0 left-[35%]"><IntercomLogo /></IconWrapper>
-             <IconWrapper className="w-16 h-16 top-[10%] left-[65%]"><DelightedLogo /></IconWrapper>
-             <IconWrapper className="w-24 h-24 top-0 left-[80%]"><PlayStoreLogo /></IconWrapper>
-             <IconWrapper className="w-16 h-16 top-[25%] left-[95%]"><XLogo /></IconWrapper>
-             
-             <IconWrapper className="w-16 h-16 top-[35%] left-[-5%]"><SurveyMonkeyLogo /></IconWrapper>
-             <IconWrapper className="w-24 h-24 top-[50%] left-[10%]"><GainsightLogo /></IconWrapper>
-             
-             <IconWrapper className="w-28 h-28 bottom-[5%] left-0"><AppStoreLogo /></IconWrapper>
-             <IconWrapper className="w-28 h-28 bottom-0 left-[28%]"><SlackLogo /></IconWrapper>
-             
-             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-44 h-44 flex items-center justify-center bg-gray-900/50 backdrop-blur-sm border border-white/10 rounded-3xl shadow-lg p-6">
-                <EnterpretGradientEIcon />
-             </div>
-
-             <IconWrapper className="w-24 h-24 bottom-[10%] left-[60%]"><SalesforceLogo /></IconWrapper>
-             <IconWrapper className="w-20 h-20 bottom-0 left-[85%]"><G2Logo /></IconWrapper>
-             <IconWrapper className="w-20 h-20 bottom-[25%] left-[88%]"><AmplitudeLogo /></IconWrapper>
-             <IconWrapper className="w-24 h-24 top-[35%] left-[70%]"><ZendeskLogo /></IconWrapper>
-             <IconWrapper className="w-20 h-20 top-[60%] left-[85%]"><InMomentLogo /></IconWrapper>
-             <IconWrapper className="w-20 h-20 bottom-[55%] left-[50%]"><ChatBubbleLogo /></IconWrapper>
+          <div className="w-full max-w-lg mx-auto">
+            <img 
+              src="/images/sections/section5.webp" 
+              alt="Integrations dashboard showing various feedback channels" 
+              className="w-full h-auto rounded-lg shadow-2xl shadow-purple-900/30"
+            />
           </div>
         </div>
       </div>

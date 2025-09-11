@@ -1,6 +1,6 @@
 import React from 'react';
 import { FeatureSectionProps, Testimonial } from './types';
-import { CanvaLogo, NotionLogo, ApolloLogo, FeeldLogo } from './components/icons/Logos';
+// Logo components are now handled as images in the components
 
 export const featureSections: FeatureSectionProps[] = [
   {
@@ -12,12 +12,12 @@ export const featureSections: FeatureSectionProps[] = [
       author: {
         name: 'Jesse Walker',
         title: 'Head of Insights and User Advocacy',
-        avatar: 'https://assets-global.website-files.com/64552562479e43697a85a4f1/654923c8e44a4286134b2933_jesse-walker-head-of-insights-and-user-advocacy-at-canva.webp',
+        avatar: '/images/people/jessewalker.webp',
       },
-      logo: <CanvaLogo />,
+      logo: <img src="/images/logos/canva.svg" alt="Canva" className="h-6 w-auto" />,
       cta: 'How Canva delights 200M users',
     },
-    image: 'https://assets-global.website-files.com/64552562479e43697a85a4f1/660c638367a73a3f5108f51c_Group%201000007129%20(1).webp',
+    image: '/images/sections/section1.webp',
     align: 'left',
   },
   {
@@ -29,12 +29,12 @@ export const featureSections: FeatureSectionProps[] = [
       author: {
         name: 'Emma Auscher',
         title: 'Global VP of Customer Experience',
-        avatar: 'https://assets-global.website-files.com/64552562479e43697a85a4f1/65492383f587d853e20e1837_emma-auscher-global-vp-of-customer-experience-at-notion.webp',
+        avatar: '/images/people/emmaauscher.webp',
       },
-      logo: <NotionLogo />,
+      logo: <img src="/images/logos/notion.svg" alt="Notion" className="h-6 w-auto" />,
       cta: 'How Notion gets insights 70% faster',
     },
-    image: 'https://assets-global.website-files.com/64552562479e43697a85a4f1/660c639e449c20516104f901_Group%201000007130%20(1).webp',
+    image: '/images/sections/section2.webp',
     align: 'right',
   },
   {
@@ -46,12 +46,12 @@ export const featureSections: FeatureSectionProps[] = [
       author: {
         name: 'Abishek Viswanthan',
         title: 'Chief Product Officer',
-        avatar: 'https://assets-global.website-files.com/64552562479e43697a85a4f1/654923363e72124581f016d9_abishek-viswanathan-cpo-at-apollo.io.webp',
+        avatar: '/images/people/abhishek.webp',
       },
-      logo: <ApolloLogo />,
+      logo: <img src="/images/logos/appoloai.svg" alt="Apollo" className="h-6 w-auto" />,
       cta: 'How Apollo grew 9x using feedback',
     },
-    image: 'https://assets-global.website-files.com/64552562479e43697a85a4f1/660c63bd93284e3a479c4a4e_Frame%201000007116.webp',
+    image: '/images/sections/section3.webp',
     align: 'left',
   },
 ];
@@ -64,6 +64,6 @@ export const testimonials: Testimonial[] = [
             title: "VP of Data",
             avatar: "https://assets-global.website-files.com/64552562479e43697a85a4f1/6549241f3e72124581f13b63_dina-mohammad-laity-vp-of-data-at-feeld.webp"
         },
-        logo: <FeeldLogo />
+        logo: <div className="h-6 w-16 bg-gray-600 rounded flex items-center justify-center text-xs text-gray-300">Feeld</div>
     }
 ];

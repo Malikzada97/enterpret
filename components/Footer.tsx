@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { EnterpretLogo, LinkedInIcon, TwitterIcon, YouTubeIcon } from './icons/Icons';
+import { LinkedInIcon, TwitterIcon, YouTubeIcon } from './icons/Icons';
 import { G2Logo } from './icons/Logos';
 
 const FooterLink: React.FC<{ href: string; children: React.ReactNode }> = ({ href, children }) => (
@@ -15,9 +15,8 @@ const Footer: React.FC = () => {
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           <div>
-            <Link to="/" className="flex items-center gap-2 text-2xl font-bold mb-4">
-              <EnterpretLogo />
-              <span className="font-semibold">Enterpret</span>
+            <Link to="/" className="flex items-center mb-4">
+              <img src="/images/logos/logo.webp" alt="Enterpret" className="h-8 w-auto" />
             </Link>
             <p className="text-gray-400 mb-6">Bridging the gap between customers and builders.</p>
             <div className="flex items-center gap-4">
